@@ -1,0 +1,3 @@
+Welcome to the TileGameAssignment wiki!
+
+q5. public and private repos. A CAPSTONE customer may prefer the use of a private repository in order to keep only relevant eyes on a project. If there is not much need for outside sources having the access to a project repository then it is likely best to limit access to the repository to only be viewed and used by those who are in the need to know. Conversely an open source project would be better as a public repo to allow greater access to anyone who has interest in the project, they may add suggestions, add to discussions, have code contributions, etc. that may progress the development of the project to meet the needs of all parties interested especially if designed to be interacted with by a wide variety of users.
